@@ -17,9 +17,13 @@ const { getDashboardCounts } = require('./controllers/dashboardController');
 const app = express();
 
 // Middleware
-app.use(cors());
-app.use(express.json());
+app.use(cors({
+    origin: "https://issue-tracker-system-alpha.vercel.app",
+    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"]
+}));
 
+app.use(express.json());
 // Home route
 app.get('/', (req, res) => {
     res.send('Issue Tracker API is running!');
