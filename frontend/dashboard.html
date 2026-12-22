@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Issue Tracker Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Issue Tracker Dashboard</h1>
+    <p>Manage and track your issues efficiently.</p>
+
+    <!-- Dashboard Statistics -->
+    <div class="dashboard-cards">
+
+        <div class="card">
+            <h3>Total Issues</h3>
+            <h2 id="totalIssues">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Open Issues</h3>
+            <h2 id="openIssues">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>In Progress</h3>
+            <h2 id="progressIssues">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Closed Issues</h3>
+            <h2 id="closedIssues">0</h2>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- Create Issue -->
+    <h2>Create New Issue</h2>
+
+    <form id="issueForm">
+
+        <input type="text" id="issueTitle"
+            placeholder="Issue Title" required>
+
+        <textarea id="issueDescription"
+            placeholder="Issue Description" required></textarea>
+
+        <select id="issuePriority">
+            <option value="low">Low Priority</option>
+            <option value="medium" selected>Medium Priority</option>
+            <option value="high">High Priority</option>
+        </select>
+
+        <button type="submit">Create Issue</button>
+
+    </form>
+
+    <p id="issueMessage"></p>
+
+    <hr>
+
+    <!-- Issues List -->
+    <h2>All Issues</h2>
+
+    <div id="issuesList"></div>
+
+    <button id="logoutBtn">Logout</button>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
