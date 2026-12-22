@@ -1,4 +1,4 @@
-const API_URL = "https://issue-tracker-system-550d.onrender.com/api";
+const API_URL = "https://issue-tracker-system-55od.onrender.com/api";
 
 // Login
 document.getElementById("loginForm").addEventListener("submit", async (e) => {
